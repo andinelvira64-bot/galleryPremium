@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Square with a pencil" icon, matching the reference UI's edit-style button
+     shape - repurposed here to mean "select photos/videos". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,12.5 V18.5 C20,19.6 19.1,20.5 18,20.5 H5.5 C4.4,20.5 3.5,19.6 3.5,18.5 V6 C3.5,4.9 4.4,4 5.5,4 H11.5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18.4,3.4 L20.6,5.6 L12.7,13.5 L9.9,14.1 L10.5,11.3 Z" />
+</vector>

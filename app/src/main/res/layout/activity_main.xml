@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg">
+
+    <!-- Header row: selection button only (item 7). Solid app_bg behind it,
+         same as the rest of the screen - never overlaps the grid below. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@color/app_bg">
+
+            <!-- Selection-mode trigger (item 7): enters multi-select immediately -
+                 same as long-pressing an item - and shows the contextual action
+                 bar (refresh, select all, move, info, wallpaper, delete). -->
+            <ImageButton
+                android:id="@+id/btnSelectMode"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginEnd="10dp"
+                android:padding="10dp"
+                android:background="@drawable/bg_ios_circle_blue"
+                android:src="@drawable/ic_select_mode_white"
+                android:contentDescription="@string/action_select_mode" />
+
+        </FrameLayout>
+
+        <!-- The grid itself: boxed between the header above and the nav bar
+             below. MainActivity sizes each cell at runtime so exactly 3 rows
+             (6 cells, since GRID_SPAN=2) fill this box at rest, no matter
+             the screen height - see setupGridRowHeight(). -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="true"
+                android:paddingHorizontal="4dp" />
+
+            <TextView
+                android:id="@+id/emptyView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+        <!-- Bottom navigation: home (mixed), video-only, photo-only, settings. -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="12dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="60dp"
+                android:layout_gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_panel"
+                android:paddingHorizontal="6dp">
+
+                <ImageButton
+                    android:id="@+id/navHome"
+                    style="@style/BottomNavIcon"
+                    android:src="@drawable/ic_home_white"
+                    android:contentDescription="@string/filter_button_show_all" />
+
+                <ImageButton
+                    android:id="@+id/navVideo"
+                    style="@style/BottomNavIcon"
+                    android:src="@drawable/ic_video_filter"
+                    android:contentDescription="@string/filter_button_show_videos" />
+
+                <ImageButton
+                    android:id="@+id/navPhoto"
+                    style="@style/BottomNavIcon"
+                    android:src="@drawable/ic_photo_filter"
+                    android:contentDescription="@string/filter_button_show_photos" />
+
+                <ImageButton
+                    android:id="@+id/navSettings"
+                    style="@style/BottomNavIcon"
+                    android:src="@drawable/ic_settings_gear_white"
+                    android:contentDescription="@string/settings_title" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

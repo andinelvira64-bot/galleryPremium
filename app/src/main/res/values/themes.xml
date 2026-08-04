@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Theme -->
+    <style name="Theme.ASsound" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/assound_primary</item>
+        <item name="android:colorPrimaryDark">@color/assound_primary_dark</item>
+        <item name="android:colorAccent">@color/assound_accent</item>
+        <item name="android:windowBackground">@color/surface_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+    </style>
+    
+    <!-- Splash Screen Theme -->
+    <style name="Theme.ASsound.Splash" parent="Theme.ASsound">
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">500</item>
+    </style>
+
+    <!-- Merged from ViumtApp -->
+<style name="Theme.ViumtApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/app_bg</item>
+        <item name="colorPrimary">@color/accent_gold</item>
+        <item name="colorPrimaryDark">@color/app_bg</item>
+        <item name="colorAccent">@color/accent_gold</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <style name="Theme.ViumtApp.Fullscreen">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+
+    <!-- Mode Samaran: same layouts as the normal browser, just a deliberately
+         distinct deep-purple palette so it's never confused with a regular
+         browsing window at a glance. -->
+    <style name="Theme.ViumtApp.Incognito" parent="Theme.ViumtApp">
+        <item name="android:windowBackground">@color/incognito_bg</item>
+        <item name="colorPrimary">@color/incognito_accent</item>
+        <item name="colorPrimaryDark">@color/incognito_bg</item>
+        <item name="colorAccent">@color/incognito_accent</item>
+    </style>
+
+    <!-- One icon slot in the gallery's bottom navigation bar. -->
+    <style name="BottomNavIcon">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_marginHorizontal">2dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+</resources>
